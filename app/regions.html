@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regions — BPS Statistics Indonesia</title>
+<meta name="description" content="Population and gross regional domestic product for Indonesia's largest provincial economies, 2024.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="gov-strip">
+  <div class="wrap">
+    <div><strong>Republic of Indonesia</strong> &middot; Badan Pusat Statistik</div>
+    <div class="strip-right">Official statistics &middot; Annual data for 2024</div>
+  </div>
+</div>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="BPS Statistics Indonesia, home">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <rect width="48" height="48" rx="4" fill="#0a3057"/>
+        <rect x="10" y="25" width="5" height="7" fill="#ffffff"/>
+        <rect x="17" y="21" width="5" height="11" fill="#ffffff"/>
+        <rect x="24" y="16" width="5" height="16" fill="#ffffff"/>
+        <rect x="31" y="11" width="5" height="21" fill="#c8102e"/>
+        <path d="M10 36h28" stroke="#c8102e" stroke-width="2"/>
+        <path d="M10 10h28" stroke="#ffffff" stroke-width="1.4" opacity=".45"/>
+      </svg>
+      <span class="brand-name">BPS<span>Statistics Indonesia</span></span>
+    </a>
+    <div class="masthead-meta">
+      <strong>Statistical Yearbook 2025</strong>
+      Population, national accounts, prices and labour<br>Final figures for the 2024 reference year
+    </div>
+  </div>
+</header>
+<nav class="site-nav" aria-label="Primary">
+  <div class="wrap">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Browse statistics <span class="bars" aria-hidden="true">&#9776;</span></button>
+    <ul class="nav-links" id="primary-nav">
+      <li><a href="index.html">Overview</a></li>
+      <li><a href="population.html">Population</a></li>
+      <li><a href="economy.html">Economy</a></li>
+      <li><a href="prices.html">Prices</a></li>
+      <li><a href="labour.html">Labour</a></li>
+      <li><a href="regions.html" aria-current="page">Regions</a></li>
+      <li><a href="sources.html">Sources</a></li>
+    </ul>
+    <div class="nav-aside"><a href="sources.html">Methodology &amp; data notes</a></div>
+  </div>
+</nav>
+
+<main id="main">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Regions</div>
+
+    <div class="page-head">
+      <div class="kicker">Regional accounts</div>
+      <h1>Regions</h1>
+      <p class="lede">Twelve provinces produce three-quarters of Indonesia&rsquo;s output and hold 69% of its people. Java dominates both, but the fastest GRDP growth in this group is in East Kalimantan.</p>
+    </div>
+
+    <div class="section tight">
+      <div class="kpi-row">
+        <div class="kpi"><div class="label">Provinces in Indonesia</div><div class="value">38</div><div class="note">12 largest shown here</div></div>
+        <div class="kpi"><div class="label">Population covered</div><div class="value">196.2<small>m</small></div><div class="note">69.2% of the national total</div></div>
+        <div class="kpi"><div class="label">GRDP covered</div><div class="value">Rp 16,658<small> tn</small></div><div class="note">75.3% of GDP</div></div>
+        <div class="kpi"><div class="label">Highest GRDP per capita</div><div class="value">Rp 296.6<small>m</small></div><div class="note">DKI Jakarta</div></div>
+      </div>
+    </div>
+
+    <div class="section" id="download">
+      <div class="section-head">
+        <div>
+          <h2>Provincial accounts, 2024</h2>
+          <p>Population, gross regional domestic product, growth and output per person.</p>
+        </div>
+        <a class="more" href="sources.html#definitions">GRDP method &rarr;</a>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <div class="controls">
+            <div class="field">
+              <label for="province-search">Search provinces</label>
+              <input id="province-search" type="search" placeholder="Type a province name" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="group-filter">Island group</label>
+              <select id="group-filter">
+                <option value="">All island groups</option>
+                <option>Java</option>
+                <option>Sumatra</option>
+                <option>Kalimantan</option>
+                <option>Sulawesi</option>
+                <option>Bali &amp; Nusa Tenggara</option>
+                <option>Maluku &amp; Papua</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>&nbsp;</label>
+              <button class="btn-ghost" id="download-csv" type="button">Download CSV</button>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" id="province-table">
+              <caption class="note" style="caption-side:top;text-align:left">Click a column heading to sort. GRDP at current prices; population in millions.</caption>
+              <thead>
+                <tr>
+                  <th scope="col" aria-sort="none"><button class="sort-button" type="button" data-key="name" data-kind="text">Province</button></th>
+                  <th scope="col" aria-sort="none"><button class="sort-button" type="button" data-key="group" data-kind="text">Island group</button></th>
+                  <th scope="col" class="num" aria-sort="none"><button class="sort-button" type="button" data-key="pop" data-kind="number">Population <em>m</em></button></th>
+                  <th scope="col" class="num" aria-sort="none"><button class="sort-button" type="button" data-key="grdp" data-kind="number">GRDP <em>Rp tn</em></button></th>
+                  <th scope="col" class="num" aria-sort="none"><button class="sort-button" type="button" data-key="growth" data-kind="number">Growth <em>%</em></button></th>
+                  <th scope="col" class="num" aria-sort="none"><button class="sort-button" type="button" data-key="percap" data-kind="number">Per capita <em>Rp m</em></button></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-name="DKI Jakarta" data-group="Java" data-pop="10.68" data-grdp="3167" data-growth="4.92" data-percap="296.6">
+                  <td><strong>DKI Jakarta</strong></td><td>Java</td><td class="num">10.68</td><td class="num">3,167</td><td class="num">4.92</td><td class="num">296.6</td>
+                </tr>
+                <tr data-name="East Java" data-group="Java" data-pop="41.42" data-grdp="2914" data-growth="4.98" data-percap="70.4">
+                  <td>East Java</td><td>Java</td><td class="num">41.42</td><td class="num">2,914</td><td class="num">4.98</td><td class="num">70.4</td>
+                </tr>
+                <tr data-name="West Java" data-group="Java" data-pop="49.47" data-grdp="2723" data-growth="5.01" data-percap="55.0">
+                  <td>West Java</td><td>Java</td><td class="num">49.47</td><td class="num">2,723</td><td class="num">5.01</td><td class="num">55.0</td>
+                </tr>
+                <tr data-name="Central Java" data-group="Java" data-pop="37.62" data-grdp="2015" data-growth="4.96" data-percap="53.6">
+                  <td>Central Java</td><td>Java</td><td class="num">37.62</td><td class="num">2,015</td><td class="num">4.96</td><td class="num">53.6</td>
+                </tr>
+                <tr data-name="North Sumatra" data-group="Sumatra" data-pop="15.43" data-grdp="1275" data-growth="5.03" data-percap="82.6">
+                  <td>North Sumatra</td><td>Sumatra</td><td class="num">15.43</td><td class="num">1,275</td><td class="num">5.03</td><td class="num">82.6</td>
+                </tr>
+                <tr data-name="Riau" data-group="Sumatra" data-pop="6.62" data-grdp="1131" data-growth="4.20" data-percap="170.8">
+                  <td>Riau</td><td>Sumatra</td><td class="num">6.62</td><td class="num">1,131</td><td class="num">4.20</td><td class="num">170.8</td>
+                </tr>
+                <tr data-name="East Kalimantan" data-group="Kalimantan" data-pop="3.90" data-grdp="1082" data-growth="5.60" data-percap="277.4">
+                  <td>East Kalimantan</td><td>Kalimantan</td><td class="num">3.90</td><td class="num">1,082</td><td class="num">5.60</td><td class="num">277.4</td>
+                </tr>
+                <tr data-name="Banten" data-group="Java" data-pop="12.43" data-grdp="884" data-growth="4.85" data-percap="71.1">
+                  <td>Banten</td><td>Java</td><td class="num">12.43</td><td class="num">884</td><td class="num">4.85</td><td class="num">71.1</td>
+                </tr>
+                <tr data-name="South Sulawesi" data-group="Sulawesi" data-pop="9.50" data-grdp="767" data-growth="5.10" data-percap="80.7">
+                  <td>South Sulawesi</td><td>Sulawesi</td><td class="num">9.50</td><td class="num">767</td><td class="num">5.10</td><td class="num">80.7</td>
+                </tr>
+                <tr data-name="Bali" data-group="Bali &amp; Nusa Tenggara" data-pop="4.42" data-grdp="317" data-growth="5.48" data-percap="71.7">
+                  <td>Bali</td><td>Bali &amp; Nusa Tenggara</td><td class="num">4.42</td><td class="num">317</td><td class="num">5.48</td><td class="num">71.7</td>
+                </tr>
+                <tr data-name="DI Yogyakarta" data-group="Java" data-pop="3.70" data-grdp="218" data-growth="4.90" data-percap="58.9">
+                  <td>DI Yogyakarta</td><td>Java</td><td class="num">3.70</td><td class="num">218</td><td class="num">4.90</td><td class="num">58.9</td>
+                </tr>
+                <tr data-name="Papua" data-group="Maluku &amp; Papua" data-pop="1.03" data-grdp="165" data-growth="3.80" data-percap="160.2">
+                  <td>Papua</td><td>Maluku &amp; Papua</td><td class="num">1.03</td><td class="num">165</td><td class="num">3.80</td><td class="num">160.2</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td>Selected provinces</td>
+                  <td><span id="result-count">Showing 12 of 12 provinces</span></td>
+                  <td class="num" id="sum-pop">196.22m</td>
+                  <td class="num" id="sum-grdp">16,658</td>
+                  <td class="num">&mdash;</td>
+                  <td class="num">&mdash;</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+          <p class="table-meta"><span id="sum-note">Selected provinces cover 69.2% of the national population and 75.3% of GDP.</span><span>Source: BPS, 2024.</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <div>
+          <h2>Regional balance</h2>
+          <p>Java&rsquo;s share of output is only slightly larger than its share of population.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head">
+            <h3>GRDP by island group, 2024</h3>
+            <p>Share of national GDP, percent.</p>
+          </div>
+          <div class="card-body">
+            <svg class="chart" viewBox="0 0 640 220" role="img" aria-labelledby="grdp-title grdp-desc">
+              <title id="grdp-title">GRDP share by island group, 2024</title>
+              <desc id="grdp-desc">Java 57.5 percent, Sumatra 21.5 percent, Kalimantan 9.0 percent, Sulawesi 7.0 percent, Bali and Nusa Tenggara 3.5 percent, Maluku and Papua 1.5 percent.</desc>
+              <g>
+                <text class="axis-label" x="0" y="18">Java</text>
+                <rect class="track" x="140" y="7" width="460" height="16" rx="2"/>
+                <rect class="hbar accent" x="140" y="7" width="440.8" height="16" rx="2"><title>57.5%</title></rect>
+                <text class="axis-value" x="640" y="19" text-anchor="end">57.5%</text>
+
+                <text class="axis-label" x="0" y="50">Sumatra</text>
+                <rect class="track" x="140" y="39" width="460" height="16" rx="2"/>
+                <rect class="hbar" x="140" y="39" width="164.8" height="16" rx="2"><title>21.5%</title></rect>
+                <text class="axis-value" x="640" y="51" text-anchor="end">21.5%</text>
+
+                <text class="axis-label" x="0" y="82">Kalimantan</text>
+                <rect class="track" x="140" y="71" width="460" height="16" rx="2"/>
+                <rect class="hbar" x="140" y="71" width="69.0" height="16" rx="2"><title>9.0%</title></rect>
+                <text class="axis-value" x="640" y="83" text-anchor="end">9.0%</text>
+
+                <text class="axis-label" x="0" y="114">Sulawesi</text>
+                <rect class="track" x="140" y="103" width="460" height="16" rx="2"/>
+                <rect class="hbar" x="140" y="103" width="53.6" height="16" rx="2"><title>7.0%</title></rect>
+                <text class="axis-value" x="640" y="115" text-anchor="end">7.0%</text>
+
+                <text class="axis-label" x="0" y="146">Bali &amp; Nusa Tenggara</text>
+                <rect class="track" x="140" y="135" width="460" height="16" rx="2"/>
+                <rect class="hbar" x="140" y="135" width="26.8" height="16" rx="2"><title>3.5%</title></rect>
+                <text class="axis-value" x="640" y="147" text-anchor="end">3.5%</text>
+
+                <text class="axis-label" x="0" y="178">Maluku &amp; Papua</text>
+                <rect class="track" x="140" y="167" width="460" height="16" rx="2"/>
+                <rect class="hbar" x="140" y="167" width="11.5" height="16" rx="2"><title>1.5%</title></rect>
+                <text class="axis-value" x="640" y="179" text-anchor="end">1.5%</text>
+              </g>
+            </svg>
+            <div class="source-note">Source: BPS regional accounts, 2024. Shares may not sum exactly because of rounding.</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <div class="card-head">
+              <h3>Concentration and gaps</h3>
+            </div>
+            <div class="card-body">
+              <ul class="plain-list">
+                <li><strong>Java</strong> 56.2% of people, 57.5% of GDP</li>
+                <li><strong>Jakarta</strong> 3.8% of people, 14.3% of GDP</li>
+                <li><strong>East Kalimantan</strong> Highest GRDP per capita in the group: Rp 277.4m</li>
+                <li><strong>Central Java</strong> Lowest in the group: Rp 53.6m</li>
+                <li><strong>Growth range</strong> 3.80% (Papua) to 5.60% (East Kalimantan)</li>
+              </ul>
+            </div>
+            <div class="card-foot">GRDP per capita is output per resident, not household income.</div>
+          </div>
+          <div class="callout" style="margin-top:20px">
+            <p><strong>Why only twelve?</strong> These are the largest provincial economies by GRDP, chosen to keep the table readable. They cover 75.3% of national output. The other 26 provinces are not shown.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="callout">
+        <p><strong>About the provincial figures.</strong> GRDP is the regional counterpart of GDP and is compiled at current prices. Population denominators are mid-year estimates, so per-capita values are approximate. All figures are rounded for this demonstration.</p>
+        <p class="note"><a href="sources.html">Read the full source note</a>.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>BPS Statistics Indonesia</h4>
+        <p>An independent demonstration portal built around BPS 2024 annual statistics. It is not an official BPS publication and does not represent the agency.</p>
+        <p>Data year 2024 &middot; Site build November 2026</p>
+      </div>
+      <div>
+        <h4>Statistics</h4>
+        <ul class="footer-links">
+          <li><a href="population.html">Population</a></li>
+          <li><a href="economy.html">Economy</a></li>
+          <li><a href="prices.html">Prices &amp; inflation</a></li>
+          <li><a href="labour.html">Labour</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reference</h4>
+        <ul class="footer-links">
+          <li><a href="regions.html">Provincial accounts</a></li>
+          <li><a href="sources.html">Sources &amp; methodology</a></li>
+          <li><a href="sources.html#definitions">Definitions</a></li>
+          <li><a href="sources.html#calendar">Release calendar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Using this site</h4>
+        <ul class="footer-links">
+          <li>Figures are rounded and approximate.</li>
+          <li>No cookies, trackers or external requests.</li>
+          <li>All charts rendered as inline SVG.</li>
+          <li><a href="regions.html#download">Download province data (CSV)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>&copy; 2026 Statistics Indonesia &mdash; demonstration build. Figures: BPS 2024.</span>
+      <span><a href="#main">Back to top</a></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js" defer></script>
+<script src="assets/regions.js" defer></script>
+</body>
+</html>
